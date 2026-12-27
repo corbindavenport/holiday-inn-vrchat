@@ -4,6 +4,8 @@ A VRChat world based on a [Polycam](https://poly.cam/) scan of a Holiday Inn hot
 
 **[Play on VRChat](https://vrchat.com/home/world/wrld_9688a0ea-014d-4890-b507-922b3e399d0c)**
 
+![Screenshot of world, showing a bed, chair, and lamp.](Preview.jpg)
+
 If you have a bug report or an idea for an improvement, please [create an issue](https://github.com/corbindavenport/holiday-inn-vrchat/issues)!
 
 ## How to set up the project
