@@ -125,6 +125,59 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &25586800
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 25586801}
+  - component: {fileID: 25586802}
+  m_Layer: 0
+  m_Name: Bed Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &25586801
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 25586800}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0, z: -0, w: 1}
+  m_LocalPosition: {x: -2.66, y: -0.937, z: -3.2}
+  m_LocalScale: {x: 2.0157835, y: 0.7284694, z: 1.6817737}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 299037023}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &25586802
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 25586800}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &37443559
 GameObject:
   m_ObjectHideFlags: 0
@@ -398,7 +451,7 @@ GameObject:
   - component: {fileID: 497599540}
   - component: {fileID: 497599541}
   m_Layer: 0
-  m_Name: Entrance Wall
+  m_Name: Entrance Wall Collider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -648,7 +701,7 @@ PrefabInstance:
     - target: {fileID: 5699767620698802767, guid: 0d3d2df115d3d5147a07bd2e971a4443,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.84
+      value: -2.835
       objectReference: {fileID: 0}
     - target: {fileID: 5699767620698802767, guid: 0d3d2df115d3d5147a07bd2e971a4443,
         type: 3}
@@ -767,7 +820,7 @@ GameObject:
   - component: {fileID: 636820465}
   - component: {fileID: 636820466}
   m_Layer: 0
-  m_Name: Interior Wall
+  m_Name: Interior Wall Collider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -820,7 +873,7 @@ GameObject:
   - component: {fileID: 765787331}
   - component: {fileID: 765787332}
   m_Layer: 0
-  m_Name: Back Wall
+  m_Name: Back Wall Collider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1164,7 +1217,7 @@ GameObject:
   - component: {fileID: 1143020245}
   - component: {fileID: 1143020246}
   m_Layer: 0
-  m_Name: Window Wall
+  m_Name: Window Wall Collider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1476,18 +1529,22 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 21b893d00d62a714e934ee7e2bb9c1b6,
         type: 3}
       insertIndex: 1
-      addedObject: {fileID: 497599540}
+      addedObject: {fileID: 25586801}
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 21b893d00d62a714e934ee7e2bb9c1b6,
         type: 3}
       insertIndex: 2
-      addedObject: {fileID: 636820465}
+      addedObject: {fileID: 497599540}
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 21b893d00d62a714e934ee7e2bb9c1b6,
         type: 3}
       insertIndex: 3
-      addedObject: {fileID: 765787331}
+      addedObject: {fileID: 636820465}
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 21b893d00d62a714e934ee7e2bb9c1b6,
         type: 3}
       insertIndex: 4
+      addedObject: {fileID: 765787331}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 21b893d00d62a714e934ee7e2bb9c1b6,
+        type: 3}
+      insertIndex: 5
       addedObject: {fileID: 1811047475}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 21b893d00d62a714e934ee7e2bb9c1b6, type: 3}
@@ -1580,7 +1637,7 @@ GameObject:
   - component: {fileID: 1811047475}
   - component: {fileID: 1811047476}
   m_Layer: 0
-  m_Name: TV Wall
+  m_Name: Front Wall Collider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1866,11 +1923,11 @@ MonoBehaviour:
   useAssignedLayers: 0
   DynamicPrefabs: []
   DynamicMaterials:
+  - {fileID: 2100000, guid: 506771de2b6f16f4494d9cad34491466, type: 2}
+  - {fileID: 2100000, guid: 1b633572d1c5a8446a5577abf921bb07, type: 2}
   - {fileID: 2100000, guid: bd298bcde25e4044aa8220f0c0a8bde5, type: 2}
   - {fileID: 2100000, guid: 4a18cb882098e4a47884a31f28f290d8, type: 2}
   - {fileID: 2100000, guid: c815f7613a04b724089c206857e57c6a, type: 2}
-  - {fileID: 2100000, guid: 506771de2b6f16f4494d9cad34491466, type: 2}
-  - {fileID: 2100000, guid: 1b633572d1c5a8446a5577abf921bb07, type: 2}
   LightMapsNear: []
   LightMapsFar: []
   LightMode: 0
