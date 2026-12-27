@@ -1,0 +1,1 @@
+Generative AI and Large Language Model (LLM) output is not allowed in this project, in order to maintain the no-AI disclosure for the [public VRChat world](https://vrchat.com/home/world/wrld_9688a0ea-014d-4890-b507-922b3e399d0c).
