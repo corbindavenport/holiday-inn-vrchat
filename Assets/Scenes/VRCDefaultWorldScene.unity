@@ -683,6 +683,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: UdonSyncPlayer (AVPro)
       objectReference: {fileID: 0}
+    - target: {fileID: 5699767620698802764, guid: 0d3d2df115d3d5147a07bd2e971a4443,
+        type: 3}
+      propertyPath: _syncMethod
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5699767620698802767, guid: 0d3d2df115d3d5147a07bd2e971a4443,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -1924,10 +1929,10 @@ MonoBehaviour:
   DynamicPrefabs: []
   DynamicMaterials:
   - {fileID: 2100000, guid: 506771de2b6f16f4494d9cad34491466, type: 2}
-  - {fileID: 2100000, guid: 1b633572d1c5a8446a5577abf921bb07, type: 2}
   - {fileID: 2100000, guid: bd298bcde25e4044aa8220f0c0a8bde5, type: 2}
-  - {fileID: 2100000, guid: 4a18cb882098e4a47884a31f28f290d8, type: 2}
+  - {fileID: 2100000, guid: 1b633572d1c5a8446a5577abf921bb07, type: 2}
   - {fileID: 2100000, guid: c815f7613a04b724089c206857e57c6a, type: 2}
+  - {fileID: 2100000, guid: 4a18cb882098e4a47884a31f28f290d8, type: 2}
   LightMapsNear: []
   LightMapsFar: []
   LightMode: 0
